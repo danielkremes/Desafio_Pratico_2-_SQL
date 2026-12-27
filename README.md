@@ -1,4 +1,5 @@
 # Desafio Prático de SQL — Base `educacursos`
+## [Site Desafio Pratico clique aqui](https://danielkremes.github.io/Desafio_Pratico_2-_SQL/)
 
 Este repositório documenta a resolução do **Desafio Prático de SQL** desenvolvido no **Databricks** (`challenger_02`).
 
